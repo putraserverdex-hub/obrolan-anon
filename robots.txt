@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /private
+
+Sitemap: https://obrolan-anon.lexdigitalhost.web.id/sitemap.xml
+
+# Crawl-delay: 10
